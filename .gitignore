@@ -1,0 +1,5 @@
+.blood/
+*.exe
+*.o
+*.a
+*.dylib
